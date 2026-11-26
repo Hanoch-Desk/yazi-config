@@ -1,0 +1,36 @@
+#:schema https://yazi-rs.github.io/schemas/yazi.json
+
+[mgr]
+ratio          = [ 1, 3, 4 ]
+sort_by        = "natural"
+sort_dir_first = true
+linemode       = "size"
+show_hidden    = false
+show_symlink   = true
+scrolloff      = 5
+
+[preview]
+wrap         = "yes"
+tab_size     = 2
+max_width    = 1000
+max_height   = 1000
+image_delay  = 30
+image_filter = "triangle"
+image_quality = 75
+
+[opener]
+# 用 Windows 侧关联程序打开（WSL 里 xdg-open 不可靠）
+open = [
+	{ run = 'explorer.exe "$(wslpath -w %s1)"', desc = "Windows 默认程序", orphan = true },
+	{ run = "xdg-open %s1", desc = "xdg-open" },
+]
+play = [
+	{ run = 'explorer.exe "$(wslpath -w %s1)"', desc = "Windows 播放器", orphan = true },
+]
+reveal = [
+	{ run = 'explorer.exe /select,"$(wslpath -w %s1)"', desc = "资源管理器定位", orphan = true },
+	{ run = "xdg-open %d1", desc = "xdg-open" },
+]
+edit = [
+	{ run = 'nvim %s', block = true, desc = "Neovim", for = "unix" },
+]

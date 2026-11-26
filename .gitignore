@@ -1,0 +1,12 @@
+# ya pkg 管理的依赖：package.toml 已锁定 rev + hash，用 `ya pkg install` 还原
+plugins/
+flavors/
+
+# 备份 / 临时文件
+*.bak
+*.bak.*
+*.orig
+*.rej
+
+# 运行时产物
+*.log

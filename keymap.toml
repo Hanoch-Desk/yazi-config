@@ -1,0 +1,36 @@
+#:schema https://yazi-rs.github.io/schemas/keymap.json
+
+[[mgr.prepend_keymap]]
+on   = "l"
+run  = "plugin smart-enter"
+desc = "进入目录，或打开文件"
+
+[[mgr.prepend_keymap]]
+on   = "p"
+run  = "plugin smart-paste"
+desc = "粘贴到悬停的目录"
+
+[[mgr.prepend_keymap]]
+on   = "T"
+run  = "plugin toggle-pane min-preview"
+desc = "显示/隐藏预览栏"
+
+[[mgr.prepend_keymap]]
+on   = [ "c", "m" ]
+run  = "plugin chmod"
+desc = "修改权限"
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "L" ]
+run  = "cd ~/lab"
+desc = "去 ~/lab"
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "D" ]
+run  = "cd ~/dotfiles"
+desc = "去 ~/dotfiles"
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "W" ]
+run  = "cd /mnt/c/Users/Hanoc"
+desc = "去 Windows 用户目录"
